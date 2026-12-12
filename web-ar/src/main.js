@@ -234,7 +234,7 @@ async function startAR() {
 
     const mindarThree = new MindARThree({
       container,
-      imageTargetSrc: '/targets/cards.mind',
+      imageTargetSrc: './targets/cards.mind',
       maxTrack: 2,
       uiLoading: 'no',
       uiScanning: 'no',
