@@ -1,0 +1,6467 @@
+newmtl Cheekridgewhite12Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Cheekridgewhite12_emap.png
+
+newmtl Taillowerlockside11Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Taillowerlockside11_emap.png
+
+newmtl Apexmagenta11Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexmagenta11_emap.png
+
+newmtl Hornfinx21Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hornfinx21_emap.png
+
+newmtl P1magentaunderline1Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1magentaunderline1_emap.png
+
+newmtl Tailuppercurlgold21Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailuppercurlgold21_emap.png
+
+newmtl Tailuppercurlgold31Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailuppercurlgold31_emap.png
+
+newmtl Wingnavy41Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy41_emap.png
+
+newmtl Taillowerlockside12Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Taillowerlockside12_emap.png
+
+newmtl P4cyancrossv1Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4cyancrossv1_emap.png
+
+newmtl Eartipwhite12Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Eartipwhite12_emap.png
+
+newmtl Taillowercurlgold31Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Taillowercurlgold31_emap.png
+
+newmtl Manepurple111Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple111_emap.png
+
+newmtl Wingleadbgold32Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold32_emap.png
+
+newmtl Taillowercurlgold21Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Taillowercurlgold21_emap.png
+
+newmtl Taillowercurlgold11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Taillowercurlgold11_emap.png
+
+newmtl P4cyancrossh1Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4cyancrossh1_emap.png
+
+newmtl Taillowercurlbasemag1Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Taillowercurlbasemag1_emap.png
+
+newmtl Tailuppercurlgold11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailuppercurlgold11_emap.png
+
+newmtl Tailuppercurlbasemag1Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailuppercurlbasemag1_emap.png
+
+newmtl P2ice1Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2ice1_emap.png
+
+newmtl Legsideinlayr11Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr11_emap.png
+
+newmtl Wingnavy52Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy52_emap.png
+
+newmtl P1whitetip1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1whitetip1_emap.png
+
+newmtl Hooffronttoegold4Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hooffronttoegold4_emap.png
+
+newmtl Tailcore111Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore111_emap.png
+
+newmtl P3ice1Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3ice1_emap.png
+
+newmtl Neckbackstep31Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Neckbackstep31_emap.png
+
+newmtl Legupperjointwhite2Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legupperjointwhite2_emap.png
+
+newmtl P3cyancrossh1Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3cyancrossh1_emap.png
+
+newmtl P4whitecloudlow1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4whitecloudlow1_emap.png
+
+newmtl Tailcore101Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore101_emap.png
+
+newmtl P3whitetip1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3whitetip1_emap.png
+
+newmtl Tailcore71Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore71_emap.png
+
+newmtl Neckmainwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Neckmainwhite1_emap.png
+
+newmtl Tailouterridge91Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailouterridge91_emap.png
+
+newmtl Tailinnershadow91Mtl
+Material Color
+Ka 0.25084 0.00775103 0.163641
+Kd 0.25084 0.00775103 0.163641
+Ke 1 1 1
+Ks 0.0226248 0.000699112 0.0147597 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailinnershadow91_emap.png
+
+newmtl Eartipwhite11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Eartipwhite11_emap.png
+
+newmtl Tailcore81Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore81_emap.png
+
+newmtl Tailcore91Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore91_emap.png
+
+newmtl Apexmagentatip1Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexmagentatip1_emap.png
+
+newmtl Neckfrontplatewhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Neckfrontplatewhite1_emap.png
+
+newmtl Hooffronttoegold2Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hooffronttoegold2_emap.png
+
+newmtl Manegoldcrest21Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest21_emap.png
+
+newmtl Tailouterridge81Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailouterridge81_emap.png
+
+newmtl P1blue1Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1blue1_emap.png
+
+newmtl Wingnavy22Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy22_emap.png
+
+newmtl Wingleadbgold61Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold61_emap.png
+
+newmtl P3cyancrossv1Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3cyancrossv1_emap.png
+
+newmtl Tailinnershadow81Mtl
+Material Color
+Ka 0.25084 0.00775103 0.163641
+Kd 0.25084 0.00775103 0.163641
+Ke 1 1 1
+Ks 0.0226248 0.000699112 0.0147597 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailinnershadow81_emap.png
+
+newmtl Wingleadbgold62Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold62_emap.png
+
+newmtl Tailouterridge71Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailouterridge71_emap.png
+
+newmtl Tailinnershadow71Mtl
+Material Color
+Ka 0.25084 0.00775103 0.163641
+Kd 0.25084 0.00775103 0.163641
+Ke 1 1 1
+Ks 0.0226248 0.000699112 0.0147597 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailinnershadow71_emap.png
+
+newmtl Tailcore41Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore41_emap.png
+
+newmtl Tailouterridge61Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailouterridge61_emap.png
+
+newmtl Tailinnershadow61Mtl
+Material Color
+Ka 0.25084 0.00775103 0.163641
+Kd 0.25084 0.00775103 0.163641
+Ke 1 1 1
+Ks 0.0226248 0.000699112 0.0147597 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailinnershadow61_emap.png
+
+newmtl Tailcore61Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore61_emap.png
+
+newmtl Tailouterridge51Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailouterridge51_emap.png
+
+newmtl Chestfrontplatewhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Chestfrontplatewhite1_emap.png
+
+newmtl Wingnavy31Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy31_emap.png
+
+newmtl Tailinnershadow51Mtl
+Material Color
+Ka 0.25084 0.00775103 0.163641
+Kd 0.25084 0.00775103 0.163641
+Ke 1 1 1
+Ks 0.0226248 0.000699112 0.0147597 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailinnershadow51_emap.png
+
+newmtl Tailcore51Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore51_emap.png
+
+newmtl Tailouterridge41Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailouterridge41_emap.png
+
+newmtl Tailinnershadow41Mtl
+Material Color
+Ka 0.25084 0.00775103 0.163641
+Kd 0.25084 0.00775103 0.163641
+Ke 1 1 1
+Ks 0.0226248 0.000699112 0.0147597 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailinnershadow41_emap.png
+
+newmtl Tailcore31Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore31_emap.png
+
+newmtl Tailcore21Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore21_emap.png
+
+newmtl Tailcore11Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Tailcore11_emap.png
+
+newmtl P2magentaunderline1Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2magentaunderline1_emap.png
+
+newmtl Earinnerpink12Mtl
+Material Color
+Ka 0.907547 0.547994 0.708298
+Kd 0.907547 0.547994 0.708298
+Ke 1 1 1
+Ks 0.0818572 0.0494269 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Earinnerpink12_emap.png
+
+newmtl P2ice2Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2ice2_emap.png
+
+newmtl P4whitecloud11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4whitecloud11_emap.png
+
+newmtl Wingnavy51Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy51_emap.png
+
+newmtl P4ice1Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4ice1_emap.png
+
+newmtl Legfrontinlay14Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay14_emap.png
+
+newmtl P4blue1Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4blue1_emap.png
+
+newmtl Manepurple51Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple51_emap.png
+
+newmtl P3blue1Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3blue1_emap.png
+
+newmtl P2whitetip1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2whitetip1_emap.png
+
+newmtl Wingleadbmag21Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag21_emap.png
+
+newmtl P2cyan1Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2cyan1_emap.png
+
+newmtl Wingleadamag62Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag62_emap.png
+
+newmtl Wingleadagold41Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold41_emap.png
+
+newmtl P2blue1Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2blue1_emap.png
+
+newmtl Legfrontinlay22Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay22_emap.png
+
+newmtl Manegoldcrest91Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest91_emap.png
+
+newmtl P1ice1Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1ice1_emap.png
+
+newmtl P1cyan1Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1cyan1_emap.png
+
+newmtl Wingindigo11Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingindigo11_emap.png
+
+newmtl Wingnavy21Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy21_emap.png
+
+newmtl Manegoldcrest61Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest61_emap.png
+
+newmtl Manepurple81Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple81_emap.png
+
+newmtl Wingnavy11Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy11_emap.png
+
+newmtl Apexmagenta21Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexmagenta21_emap.png
+
+newmtl Apexgoldhook1Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexgoldhook1_emap.png
+
+newmtl Wingleadbmag61Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag61_emap.png
+
+newmtl Wingleadamag61Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag61_emap.png
+
+newmtl Wingleadagold61Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold61_emap.png
+
+newmtl Legsideinlayr32Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr32_emap.png
+
+newmtl Wingleadbmag51Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag51_emap.png
+
+newmtl Legupperjointwhite3Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legupperjointwhite3_emap.png
+
+newmtl Wingleadbgold51Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold51_emap.png
+
+newmtl P1whitetip2Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1whitetip2_emap.png
+
+newmtl Wingleadamag51Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag51_emap.png
+
+newmtl Legfrontinlay21Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay21_emap.png
+
+newmtl Manegoldcrest31Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest31_emap.png
+
+newmtl Wingleadagold51Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold51_emap.png
+
+newmtl Wingleadbmag41Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag41_emap.png
+
+newmtl Wingleadbgold41Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold41_emap.png
+
+newmtl Legfrontinlay11Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay11_emap.png
+
+newmtl Wingleadbmag12Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag12_emap.png
+
+newmtl Wingleadamag41Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag41_emap.png
+
+newmtl P1blue2Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1blue2_emap.png
+
+newmtl Wingleadbmag31Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag31_emap.png
+
+newmtl Wingleadbgold31Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold31_emap.png
+
+newmtl Wingleadbgold52Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold52_emap.png
+
+newmtl Wingleadamag31Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag31_emap.png
+
+newmtl Manemagenta21Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta21_emap.png
+
+newmtl P4blue2Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4blue2_emap.png
+
+newmtl Wingleadagold31Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold31_emap.png
+
+newmtl Wingleadbgold21Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold21_emap.png
+
+newmtl Wingleadamag21Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag21_emap.png
+
+newmtl Wingleadagold21Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold21_emap.png
+
+newmtl Wingleadbmag11Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag11_emap.png
+
+newmtl P2whitetip2Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2whitetip2_emap.png
+
+newmtl Wingleadbgold11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold11_emap.png
+
+newmtl Manemagenta91Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta91_emap.png
+
+newmtl Wingleadamag11Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag11_emap.png
+
+newmtl Wingleadbmag32Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag32_emap.png
+
+newmtl Wingleadagold11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold11_emap.png
+
+newmtl Wingleadbmag01Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag01_emap.png
+
+newmtl Legsideinlayr23Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr23_emap.png
+
+newmtl Legsideinlayl22Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl22_emap.png
+
+newmtl Wingleadbgold01Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold01_emap.png
+
+newmtl Chinshadowlilac1Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Chinshadowlilac1_emap.png
+
+newmtl Wingleadamag01Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag01_emap.png
+
+newmtl Wingleadagold01Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold01_emap.png
+
+newmtl P4whitecloudlow2Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4whitecloudlow2_emap.png
+
+newmtl Legfrontinlay33Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay33_emap.png
+
+newmtl P4whitecloud12Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4whitecloud12_emap.png
+
+newmtl Legsideinlayr34Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr34_emap.png
+
+newmtl P2magentaunderline2Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2magentaunderline2_emap.png
+
+newmtl P4ice2Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4ice2_emap.png
+
+newmtl P4cyancrossh2Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4cyancrossh2_emap.png
+
+newmtl P4cyancrossv2Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P4cyancrossv2_emap.png
+
+newmtl Legfrontinlay12Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay12_emap.png
+
+newmtl P3whitetip2Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3whitetip2_emap.png
+
+newmtl P3ice2Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3ice2_emap.png
+
+newmtl Hiphaunch12Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hiphaunch12_emap.png
+
+newmtl P3cyancrossh2Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3cyancrossh2_emap.png
+
+newmtl Legsideinlayr24Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr24_emap.png
+
+newmtl P3cyancrossv2Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3cyancrossv2_emap.png
+
+newmtl P3blue2Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P3blue2_emap.png
+
+newmtl Snoutlowerwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Snoutlowerwhite1_emap.png
+
+newmtl P2cyan2Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2cyan2_emap.png
+
+newmtl Eyeborderteal11Mtl
+Material Color
+Ka 0.00658496 0.0545923 0.106156
+Kd 0.00658496 0.0545923 0.106156
+Ke 1 1 1
+Ks 0.000593937 0.00492401 0.00957486 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Eyeborderteal11_emap.png
+
+newmtl P2blue2Mtl
+Material Color
+Ka 0.00902149 0.190463 0.708298
+Kd 0.00902149 0.190463 0.708298
+Ke 1 1 1
+Ks 0.000813703 0.017179 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P2blue2_emap.png
+
+newmtl Legsideinlayr12Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr12_emap.png
+
+newmtl Wingleadamag22Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag22_emap.png
+
+newmtl P1magentaunderline2Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1magentaunderline2_emap.png
+
+newmtl Manemagenta111Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta111_emap.png
+
+newmtl P1ice2Mtl
+Material Color
+Ka 0.442323 0.796917 0.940601
+Kd 0.442323 0.796917 0.940601
+Ke 1 1 1
+Ks 0.0398958 0.0718787 0.0848385 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1ice2_emap.png
+
+newmtl P1cyan2Mtl
+Material Color
+Ka 0.0302565 0.68002 0.923993
+Kd 0.0302565 0.68002 0.923993
+Ke 1 1 1
+Ks 0.00272902 0.0613352 0.0833406 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke P1cyan2_emap.png
+
+newmtl Wingnavy12Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy12_emap.png
+
+newmtl Wingnavy42Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy42_emap.png
+
+newmtl Browridgewhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Browridgewhite1_emap.png
+
+newmtl Wingleadbmag62Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag62_emap.png
+
+newmtl Wingnavy32Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingnavy32_emap.png
+
+newmtl Wingindigo12Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingindigo12_emap.png
+
+newmtl Apexmagentatip2Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexmagentatip2_emap.png
+
+newmtl Apexmagenta22Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexmagenta22_emap.png
+
+newmtl Apexmagenta12Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexmagenta12_emap.png
+
+newmtl Headskullwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Headskullwhite1_emap.png
+
+newmtl Apexgoldhook2Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Apexgoldhook2_emap.png
+
+newmtl Wingleadbgold22Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold22_emap.png
+
+newmtl Wingleadagold62Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold62_emap.png
+
+newmtl Legfrontinlay23Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay23_emap.png
+
+newmtl Wingleadbmag52Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag52_emap.png
+
+newmtl Wingleadamag52Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag52_emap.png
+
+newmtl Wingleadagold52Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold52_emap.png
+
+newmtl Manemagenta41Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta41_emap.png
+
+newmtl Wingleadbmag42Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag42_emap.png
+
+newmtl Wingleadbgold42Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold42_emap.png
+
+newmtl Wingleadamag42Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag42_emap.png
+
+newmtl Wingleadagold42Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold42_emap.png
+
+newmtl Wingleadamag32Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag32_emap.png
+
+newmtl Wingleadagold32Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold32_emap.png
+
+newmtl Wingleadbmag22Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag22_emap.png
+
+newmtl Wingleadagold22Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold22_emap.png
+
+newmtl Wingleadbgold12Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold12_emap.png
+
+newmtl Wingleadamag12Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag12_emap.png
+
+newmtl Manegoldcrest41Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest41_emap.png
+
+newmtl Wingleadagold12Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold12_emap.png
+
+newmtl Legsideinlayr13Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr13_emap.png
+
+newmtl Wingleadbmag02Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbmag02_emap.png
+
+newmtl Manepurple41Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple41_emap.png
+
+newmtl Wingleadbgold02Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadbgold02_emap.png
+
+newmtl Wingleadamag02Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadamag02_emap.png
+
+newmtl Wingleadagold02Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Wingleadagold02_emap.png
+
+newmtl Manemagenta121Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta121_emap.png
+
+newmtl Manepurple121Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple121_emap.png
+
+newmtl Maneinner121Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner121_emap.png
+
+newmtl Maneinner111Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner111_emap.png
+
+newmtl Manegoldcrest101Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest101_emap.png
+
+newmtl Hornfinz21Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hornfinz21_emap.png
+
+newmtl Manemagenta101Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta101_emap.png
+
+newmtl Manepurple101Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple101_emap.png
+
+newmtl Maneinner101Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner101_emap.png
+
+newmtl Manepurple91Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple91_emap.png
+
+newmtl Maneinner91Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner91_emap.png
+
+newmtl Backdorsalstepwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Backdorsalstepwhite1_emap.png
+
+newmtl Manegoldcrest81Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest81_emap.png
+
+newmtl Manemagenta81Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta81_emap.png
+
+newmtl Maneinner81Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner81_emap.png
+
+newmtl Manegoldcrest71Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest71_emap.png
+
+newmtl Manepurple21Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple21_emap.png
+
+newmtl Manemagenta71Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta71_emap.png
+
+newmtl Manemagenta51Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta51_emap.png
+
+newmtl Manepurple71Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple71_emap.png
+
+newmtl Maneinner71Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner71_emap.png
+
+newmtl Manemagenta61Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta61_emap.png
+
+newmtl Manepurple61Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple61_emap.png
+
+newmtl Maneinner61Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner61_emap.png
+
+newmtl Manegoldcrest51Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest51_emap.png
+
+newmtl Maneinner51Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner51_emap.png
+
+newmtl Maneinner41Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner41_emap.png
+
+newmtl Manemagenta31Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta31_emap.png
+
+newmtl Manepurple31Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple31_emap.png
+
+newmtl Maneinner31Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner31_emap.png
+
+newmtl Maneinner21Mtl
+Material Color
+Ka 0.00369724 0.0103978 0.157281
+Kd 0.00369724 0.0103978 0.157281
+Ke 1 1 1
+Ks 0.000333476 0.000937841 0.0141861 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner21_emap.png
+
+newmtl Manegoldcrest11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manegoldcrest11_emap.png
+
+newmtl Manemagenta11Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manemagenta11_emap.png
+
+newmtl Manepurple11Mtl
+Material Color
+Ka 0.121986 0.0151752 0.43134
+Kd 0.121986 0.0151752 0.43134
+Ke 1 1 1
+Ks 0.0110026 0.00136875 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Manepurple11_emap.png
+
+newmtl Maneinner11Mtl
+Material Color
+Ka 0.0253713 0.0118813 0.275833
+Kd 0.0253713 0.0118813 0.275833
+Ke 1 1 1
+Ks 0.00228839 0.00107165 0.024879 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Maneinner11_emap.png
+
+newmtl Horntipgold1Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Horntipgold1_emap.png
+
+newmtl Hornfinz11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hornfinz11_emap.png
+
+newmtl Hornfinx11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hornfinx11_emap.png
+
+newmtl Hornshaftcore1Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hornshaftcore1_emap.png
+
+newmtl Hornfrontgem1Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+newmtl Horncollargold1Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Horncollargold1_emap.png
+
+newmtl Horncollarmagenta1Mtl
+Material Color
+Ka 0.560499 0.0231036 0.399293
+Kd 0.560499 0.0231036 0.399293
+Ke 1 1 1
+Ks 0.0505548 0.00208385 0.0360147 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Horncollarmagenta1_emap.png
+
+newmtl Legfrontinlay34Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay34_emap.png
+
+newmtl Earinnerpink11Mtl
+Material Color
+Ka 0.907547 0.547994 0.708298
+Kd 0.907547 0.547994 0.708298
+Ke 1 1 1
+Ks 0.0818572 0.0494269 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Earinnerpink11_emap.png
+
+newmtl Earbasewhite11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Earbasewhite11_emap.png
+
+newmtl Eyecoreglowcyan11Mtl
+Material Color
+Ka 0.311181 0.9743 1
+Kd 0.311181 0.9743 1
+Ks 0.0280673 0.0878781 0.0901961 
+
+d 1
+
+Ns 0
+
+newmtl Eyeringmidcyan11Mtl
+Material Color
+Ka 0.0356144 0.560499 0.751895
+Kd 0.0356144 0.560499 0.751895
+Ke 1 1 1
+Ks 0.00321228 0.0505548 0.067818 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Eyeringmidcyan11_emap.png
+
+newmtl Nostrilpink11Mtl
+Material Color
+Ka 0.907547 0.547994 0.708298
+Kd 0.907547 0.547994 0.708298
+Ke 1 1 1
+Ks 0.0818572 0.0494269 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Nostrilpink11_emap.png
+
+newmtl Legfrontinlay32Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay32_emap.png
+
+newmtl Cheekridgewhite11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Cheekridgewhite11_emap.png
+
+newmtl Earbasewhite12Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Earbasewhite12_emap.png
+
+newmtl Eyeringmidcyan12Mtl
+Material Color
+Ka 0.0356144 0.560499 0.751895
+Kd 0.0356144 0.560499 0.751895
+Ke 1 1 1
+Ks 0.00321228 0.0505548 0.067818 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Eyeringmidcyan12_emap.png
+
+newmtl Eyeborderteal12Mtl
+Material Color
+Ka 0.00658496 0.0545923 0.106156
+Kd 0.00658496 0.0545923 0.106156
+Ke 1 1 1
+Ks 0.000593937 0.00492401 0.00957486 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Eyeborderteal12_emap.png
+
+newmtl Nostrilpink12Mtl
+Material Color
+Ka 0.907547 0.547994 0.708298
+Kd 0.907547 0.547994 0.708298
+Ke 1 1 1
+Ks 0.0818572 0.0494269 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Nostrilpink12_emap.png
+
+newmtl Mouthindentlilac1Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Mouthindentlilac1_emap.png
+
+newmtl Snouttippink1Mtl
+Material Color
+Ka 0.907547 0.547994 0.708298
+Kd 0.907547 0.547994 0.708298
+Ke 1 1 1
+Ks 0.0818572 0.0494269 0.0638857 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Snouttippink1_emap.png
+
+newmtl Snoutupperwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Snoutupperwhite1_emap.png
+
+newmtl Foreheadcrownwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Foreheadcrownwhite1_emap.png
+
+newmtl Legsideinlayr31Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr31_emap.png
+
+newmtl Hooffronttoegold3Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hooffronttoegold3_emap.png
+
+newmtl Legsideinlayl31Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl31_emap.png
+
+newmtl Legshaftwhite4Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legshaftwhite4_emap.png
+
+newmtl Legfrontinlay31Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay31_emap.png
+
+newmtl Legsideinlayr21Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr21_emap.png
+
+newmtl Legsideinlayl21Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl21_emap.png
+
+newmtl Legsideinlayl11Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl11_emap.png
+
+newmtl Legupperjointwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legupperjointwhite1_emap.png
+
+newmtl Legshaftwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legshaftwhite1_emap.png
+
+newmtl Hoofcoronetgold1Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofcoronetgold1_emap.png
+
+newmtl Hooffronttoegold1Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hooffronttoegold1_emap.png
+
+newmtl Hoofsolegold1Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofsolegold1_emap.png
+
+newmtl Legsideinlayl32Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl32_emap.png
+
+newmtl Legsideinlayr22Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr22_emap.png
+
+newmtl Legsideinlayl12Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl12_emap.png
+
+newmtl Legshaftwhite2Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legshaftwhite2_emap.png
+
+newmtl Hoofcoronetgold2Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofcoronetgold2_emap.png
+
+newmtl Hoofsolegold2Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofsolegold2_emap.png
+
+newmtl Legsideinlayr33Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr33_emap.png
+
+newmtl Legsideinlayl33Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl33_emap.png
+
+newmtl Legsideinlayl23Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl23_emap.png
+
+newmtl Legsideinlayl13Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl13_emap.png
+
+newmtl Legfrontinlay13Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay13_emap.png
+
+newmtl Legshaftwhite3Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legshaftwhite3_emap.png
+
+newmtl Hoofcoronetgold3Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofcoronetgold3_emap.png
+
+newmtl Hoofsolegold3Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofsolegold3_emap.png
+
+newmtl Legsideinlayl34Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl34_emap.png
+
+newmtl Legsideinlayl24Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl24_emap.png
+
+newmtl Legsideinlayl14Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayl14_emap.png
+
+newmtl Legfrontinlay24Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legfrontinlay24_emap.png
+
+newmtl Legsideinlayr14Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legsideinlayr14_emap.png
+
+newmtl Legupperjointwhite4Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Legupperjointwhite4_emap.png
+
+newmtl Hoofcoronetgold4Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofcoronetgold4_emap.png
+
+newmtl Hoofsolegold4Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hoofsolegold4_emap.png
+
+newmtl Neckbackstep21Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Neckbackstep21_emap.png
+
+newmtl Neckbackstep11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Neckbackstep11_emap.png
+
+newmtl Rearcroupgold11Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Rearcroupgold11_emap.png
+
+newmtl Flankinlay131Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Flankinlay131_emap.png
+
+newmtl Flankinlay121Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Flankinlay121_emap.png
+
+newmtl Flankinlay111Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Flankinlay111_emap.png
+
+newmtl Hiphaunch11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Hiphaunch11_emap.png
+
+newmtl Shoulderupperstep11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Shoulderupperstep11_emap.png
+
+newmtl Shoulderhaunch11Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Shoulderhaunch11_emap.png
+
+newmtl Rearcroupgold12Mtl
+Material Color
+Ka 0.859174 0.547994 0.0328759
+Kd 0.859174 0.547994 0.0328759
+Ke 1 1 1
+Ks 0.0774941 0.0494269 0.00296528 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Rearcroupgold12_emap.png
+
+newmtl Flankinlay132Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Flankinlay132_emap.png
+
+newmtl Flankinlay122Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Flankinlay122_emap.png
+
+newmtl Flankinlay112Mtl
+Material Color
+Ka 0.666117 0.666117 0.812241
+Kd 0.666117 0.666117 0.812241
+Ke 1 1 1
+Ks 0.0600811 0.0600811 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Flankinlay112_emap.png
+
+newmtl Shoulderupperstep12Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Shoulderupperstep12_emap.png
+
+newmtl Shoulderhaunch12Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Shoulderhaunch12_emap.png
+
+newmtl Chestuppercollarwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Chestuppercollarwhite1_emap.png
+
+newmtl Bellystepwhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Bellystepwhite1_emap.png
+
+newmtl Torsocorewhite1Mtl
+Material Color
+Ka 0.859174 0.875138 0.95737
+Kd 0.859174 0.875138 0.95737
+Ke 1 1 1
+Ks 0.0774941 0.078934 0.086351 
+
+d 1
+
+Ns 0
+
+map_Ka Taillowerlockside11_diff.png
+map_Kd Taillowerlockside11_diff.png
+map_d Taillowerlockside11_diff.png
+
+map_Bump Taillowerlockside11_nmap.png
+
+map_Ns Taillowerlockside11_spec.png
+
+map_Ke Torsocorewhite1_emap.png
+

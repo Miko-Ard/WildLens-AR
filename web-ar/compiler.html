@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindAR Card Compiler (Lokal)</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #0f172a;
+        color: #f8fafc;
+        margin: 0;
+        padding: 24px;
+      }
+      .container {
+        max-width: 860px;
+        margin: 0 auto;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 14px;
+        margin: 20px 0;
+      }
+      .card-item {
+        background: #1e293b;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 10px;
+        text-align: center;
+      }
+      .card-item img {
+        width: 100%;
+        border-radius: 8px;
+        display: block;
+        margin-bottom: 8px;
+      }
+      button {
+        padding: 12px 20px;
+        border: none;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #38bdf8, #6366f1);
+        color: white;
+        font-weight: 700;
+        font-size: 15px;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      #status {
+        margin-top: 14px;
+        color: #38bdf8;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>MindAR Local Target Compiler</h1>
+      <p>Tool cadangan untuk meng-compile ulang 6 gambar kartu menjadi <code>cards.mind</code> secara lokal di browser. Simpan hasil download ke <code>web-ar/public/targets/cards.mind</code>.</p>
+      <div class="grid" id="cards-grid"></div>
+      <button id="compile-btn" type="button">Compile 6 Kartu &rarr; Download cards.mind</button>
+      <p id="status"></p>
+    </div>
+    <script type="module" src="/src/compiler.js"></script>
+  </body>
+</html>

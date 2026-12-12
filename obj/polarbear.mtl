@@ -1,0 +1,931 @@
+newmtl Lowerjawwhite1Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Lowerjawwhite1_emap.png
+
+newmtl Browbarr1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Browbarr1_emap.png
+
+newmtl Browbarl1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Browbarl1_emap.png
+
+newmtl Crystalbasefront1Mtl
+Material Color
+Ka 0.0253713 0.259027 0.68002
+Kd 0.0253713 0.259027 0.68002
+Ks 0.010049 0.102595 0.269341 
+
+d 0.803922
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Snoutupper1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Snoutupper1_emap.png
+
+newmtl Mouthshadowgap1Mtl
+Material Color
+Ka 0.0253713 0.0328759 0.0445526
+Kd 0.0253713 0.0328759 0.0445526
+Ke 1 1 1
+Ks 0.00228839 0.00296528 0.00401847 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Mouthshadowgap1_emap.png
+
+newmtl Pawblock3Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawblock3_emap.png
+
+newmtl Headsidepanell1Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Headsidepanell1_emap.png
+
+newmtl Nosetipblack1Mtl
+Material Color
+Ka 0.00552174 0.00658496 0.00902149
+Kd 0.00552174 0.00658496 0.00902149
+Ke 1 1 1
+Ks 0.00049804 0.000593937 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Nosetipblack1_emap.png
+
+newmtl Eyeglowl1Mtl
+Material Color
+Ka 0.0384727 0.875138 1
+Kd 0.0384727 0.875138 1
+Ks 0.00347009 0.078934 0.0901961 
+
+d 1
+
+Ns 0
+
+newmtl Crystalbladerear1Mtl
+Material Color
+Ka 0.0253713 0.259027 0.68002
+Kd 0.0253713 0.259027 0.68002
+Ks 0.010049 0.102595 0.269341 
+
+d 0.823529
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Eyesocketl1Mtl
+Material Color
+Ka 0.00552174 0.00658496 0.00902149
+Kd 0.00552174 0.00658496 0.00902149
+Ke 1 1 1
+Ks 0.00049804 0.000593937 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Eyesocketl1_emap.png
+
+newmtl Pawblock4Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawblock4_emap.png
+
+newmtl Earinnerl1Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Earinnerl1_emap.png
+
+newmtl Earmainl1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Earmainl1_emap.png
+
+newmtl Eyesocketr1Mtl
+Material Color
+Ka 0.00552174 0.00658496 0.00902149
+Kd 0.00552174 0.00658496 0.00902149
+Ke 1 1 1
+Ks 0.00049804 0.000593937 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Eyesocketr1_emap.png
+
+newmtl Pawanklerim2Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawanklerim2_emap.png
+
+newmtl Earinnerr1Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Earinnerr1_emap.png
+
+newmtl Earmainr1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Earmainr1_emap.png
+
+newmtl Headsidepanelr1Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Headsidepanelr1_emap.png
+
+newmtl Browbridgecenter1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Browbridgecenter1_emap.png
+
+newmtl Headmainblock1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Headmainblock1_emap.png
+
+newmtl Neckblock1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Neckblock1_emap.png
+
+newmtl Crystalbladesecondary1Mtl
+Material Color
+Ka 0.157281 0.666117 0.835528
+Kd 0.157281 0.666117 0.835528
+Ks 0.0622955 0.263835 0.330935 
+
+d 0.780392
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Chestfrontstep1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Chestfrontstep1_emap.png
+
+newmtl Crystalbladeneedle1Mtl
+Material Color
+Ka 0.121986 0.781751 0.9743
+Kd 0.121986 0.781751 0.9743
+Ks 0.0483159 0.309635 0.385899 
+
+d 0.780392
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Pawblock2Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawblock2_emap.png
+
+newmtl Crystalblademain1Mtl
+Material Color
+Ka 0.0619075 0.453456 0.84337
+Kd 0.0619075 0.453456 0.84337
+Ks 0.0245202 0.179604 0.334041 
+
+d 0.803922
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Icedripstrip51Mtl
+Material Color
+Ka 0.157281 0.666117 0.835528
+Kd 0.157281 0.666117 0.835528
+Ks 0.0622955 0.263835 0.330935 
+
+d 0.760784
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Icedripstrip41Mtl
+Material Color
+Ka 0.0619075 0.453456 0.84337
+Kd 0.0619075 0.453456 0.84337
+Ks 0.0245202 0.179604 0.334041 
+
+d 0.760784
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Upperlegarmorblock1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Upperlegarmorblock1_emap.png
+
+newmtl Lowerlegblock1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Lowerlegblock1_emap.png
+
+newmtl Clawmain41Mtl
+Material Color
+Ka 0.121986 0.781751 0.9743
+Kd 0.121986 0.781751 0.9743
+Ks 0.0483159 0.309635 0.385899 
+
+d 0.803922
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Pawanklerim1Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawanklerim1_emap.png
+
+newmtl Pawblock1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawblock1_emap.png
+
+newmtl Upperlegarmorblock2Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Upperlegarmorblock2_emap.png
+
+newmtl Lowerlegblock2Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Lowerlegblock2_emap.png
+
+newmtl Lowerlegblock4Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Lowerlegblock4_emap.png
+
+newmtl Upperlegarmorblock3Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Upperlegarmorblock3_emap.png
+
+newmtl Lowerlegblock3Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Lowerlegblock3_emap.png
+
+newmtl Pawanklerim3Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawanklerim3_emap.png
+
+newmtl Upperlegarmorblock4Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Upperlegarmorblock4_emap.png
+
+newmtl Pawanklerim4Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Pawanklerim4_emap.png
+
+newmtl Torsomainblock1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Torsomainblock1_emap.png
+
+newmtl Dorsalrearfinl21Mtl
+Material Color
+Ka 0.0619075 0.453456 0.84337
+Kd 0.0619075 0.453456 0.84337
+Ks 0.0245202 0.179604 0.334041 
+
+d 0.780392
+
+Ns 0
+
+map_Ka Crystalbladerear1_diff.png
+map_Kd Crystalbladerear1_diff.png
+map_d Crystalbladerear1_diff.png
+
+map_Bump Crystalbladerear1_nmap.png
+
+newmtl Tailblock1Mtl
+Material Color
+Ka 0.923993 0.948965 0.9743
+Kd 0.923993 0.948965 0.9743
+Ke 1 1 1
+Ks 0.0833406 0.0855929 0.0878781 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Tailblock1_emap.png
+
+newmtl Tailundershade1Mtl
+Material Color
+Ka 0.751895 0.812241 0.875138
+Kd 0.751895 0.812241 0.875138
+Ke 1 1 1
+Ks 0.067818 0.073261 0.078934 
+
+d 1
+
+Ns 0
+
+map_Ka Lowerjawwhite1_diff.png
+map_Kd Lowerjawwhite1_diff.png
+map_d Lowerjawwhite1_diff.png
+
+map_Bump Lowerjawwhite1_nmap.png
+
+map_Ns Lowerjawwhite1_spec.png
+
+map_Ke Tailundershade1_emap.png
+

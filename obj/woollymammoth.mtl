@@ -1,0 +1,5659 @@
+newmtl Eyesocketl1Mtl
+Material Color
+Ka 0.0277553 0.00552174 0.00168692
+Kd 0.0277553 0.00552174 0.00168692
+Ke 1 1 1
+Ks 0.00250342 0.00049804 0.000152153 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Eyesocketl1_emap.png
+
+newmtl Tusktipterminal1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tusktipterminal1_emap.png
+
+newmtl Tuskrootcheeksleeve2Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskrootcheeksleeve2_emap.png
+
+newmtl Tuskstep292Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep292_emap.png
+
+newmtl Flankicicle4ltop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle4ltop1_emap.png
+
+newmtl Tuskstep191Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep191_emap.png
+
+newmtl Tuskstep262Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep262_emap.png
+
+newmtl Shinfrostblend4Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Shinfrostblend4_emap.png
+
+newmtl Tuskstep121Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep121_emap.png
+
+newmtl Tuskstep291Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep291_emap.png
+
+newmtl Tuskstep281Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep281_emap.png
+
+newmtl Tuskstep241Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep241_emap.png
+
+newmtl Headsnowdripinnerl1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowdripinnerl1_emap.png
+
+newmtl Tuskstep261Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep261_emap.png
+
+newmtl Bellysnowbase1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellysnowbase1_emap.png
+
+newmtl Flankicicle4rtop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle4rtop1_emap.png
+
+newmtl Tuskstep221Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep221_emap.png
+
+newmtl Tuskstep271Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep271_emap.png
+
+newmtl Tuskstep251Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep251_emap.png
+
+newmtl Trunkseg91Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg91_emap.png
+
+newmtl Tuskstep151Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep151_emap.png
+
+newmtl Snowbackmidtier1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowbackmidtier1_emap.png
+
+newmtl Tuskstep231Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep231_emap.png
+
+newmtl Bellyiciclealtip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclealtip1_emap.png
+
+newmtl Tuskstep152Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep152_emap.png
+
+newmtl Torsoshoulderbulk1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsoshoulderbulk1_emap.png
+
+newmtl Earicicleinnertip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleinnertip1_emap.png
+
+newmtl Tuskstep211Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep211_emap.png
+
+newmtl Flankupperl1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankupperl1_emap.png
+
+newmtl Trunkseg11Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg11_emap.png
+
+newmtl Tuskstep201Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep201_emap.png
+
+newmtl Neckbridgelower1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Neckbridgelower1_emap.png
+
+newmtl Headsnowdripouterr1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowdripouterr1_emap.png
+
+newmtl Tuskstep181Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep181_emap.png
+
+newmtl Trunktipfrostcap1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunktipfrostcap1_emap.png
+
+newmtl Tuskstep171Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep171_emap.png
+
+newmtl Flankicicle5rtip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle5rtip1_emap.png
+
+newmtl Tuskstep12Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep12_emap.png
+
+newmtl Tuskstep52Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep52_emap.png
+
+newmtl Tuskstep161Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep161_emap.png
+
+newmtl Tuskstep141Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep141_emap.png
+
+newmtl Tuskstep112Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep112_emap.png
+
+newmtl Tuskstep131Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep131_emap.png
+
+newmtl Tuskstep111Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep111_emap.png
+
+newmtl Tuskstep212Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep212_emap.png
+
+newmtl Tuskstep101Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep101_emap.png
+
+newmtl Skirtlockhipl1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockhipl1_emap.png
+
+newmtl Tuskstep91Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep91_emap.png
+
+newmtl Toenailcap0885Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0885_emap.png
+
+newmtl Tuskstep81Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep81_emap.png
+
+newmtl Tuskstep22Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep22_emap.png
+
+newmtl Tuskstep71Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep71_emap.png
+
+newmtl Tuskstep62Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep62_emap.png
+
+newmtl Tuskstep82Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep82_emap.png
+
+newmtl Tuskstep272Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep272_emap.png
+
+newmtl Tuskstep61Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep61_emap.png
+
+newmtl Tuskstep252Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep252_emap.png
+
+newmtl Footsideicebevel1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footsideicebevel1_emap.png
+
+newmtl Tuskstep51Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep51_emap.png
+
+newmtl Browfrostlipr1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Browfrostlipr1_emap.png
+
+newmtl Tuskstep41Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep41_emap.png
+
+newmtl Tuskstep242Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep242_emap.png
+
+newmtl Tuskstep31Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep31_emap.png
+
+newmtl Tuskstep21Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep21_emap.png
+
+newmtl Flankicicle1lmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle1lmid1_emap.png
+
+newmtl Tuskstep11Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep11_emap.png
+
+newmtl Tuskrootcheeksleeve1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskrootcheeksleeve1_emap.png
+
+newmtl Tuskstep282Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep282_emap.png
+
+newmtl Tuskstep92Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep92_emap.png
+
+newmtl Tuskstep232Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep232_emap.png
+
+newmtl Tuskstep222Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep222_emap.png
+
+newmtl Tuskstep202Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep202_emap.png
+
+newmtl Skirtlockfrontr1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockfrontr1_emap.png
+
+newmtl Tuskstep192Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep192_emap.png
+
+newmtl Tuskstep182Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep182_emap.png
+
+newmtl Tuskstep172Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep172_emap.png
+
+newmtl Bellyiciclebltip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclebltip1_emap.png
+
+newmtl Tuskstep162Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep162_emap.png
+
+newmtl Tuskstep142Mtl
+Material Color
+Ka 0.65237 0.547994 0.329729
+Kd 0.65237 0.547994 0.329729
+Ke 1 1 1
+Ks 0.0588412 0.0494269 0.0297403 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep142_emap.png
+
+newmtl Tuskstep132Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep132_emap.png
+
+newmtl Tuskstep122Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep122_emap.png
+
+newmtl Tuskstep102Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep102_emap.png
+
+newmtl Tuskstep72Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep72_emap.png
+
+newmtl Tuskstep42Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep42_emap.png
+
+newmtl Tuskstep32Mtl
+Material Color
+Ka 0.84337 0.751895 0.511398
+Kd 0.84337 0.751895 0.511398
+Ke 1 1 1
+Ks 0.0760686 0.067818 0.0461261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tuskstep32_emap.png
+
+newmtl Earinnerrecess2Mtl
+Material Color
+Ka 0.0277553 0.00552174 0.00168692
+Kd 0.0277553 0.00552174 0.00168692
+Ke 1 1 1
+Ks 0.00250342 0.00049804 0.000152153 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earinnerrecess2_emap.png
+
+newmtl Tusktipterminal2Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tusktipterminal2_emap.png
+
+newmtl Trunkseg141Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg141_emap.png
+
+newmtl Trunkseg131Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg131_emap.png
+
+newmtl Toenailbase0883Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0883_emap.png
+
+newmtl Trunkseg121Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg121_emap.png
+
+newmtl Trunkseg111Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg111_emap.png
+
+newmtl Trunkseg101Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg101_emap.png
+
+newmtl Footsideicebevel4Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footsideicebevel4_emap.png
+
+newmtl Trunkseg81Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg81_emap.png
+
+newmtl Earicicleoutermid2Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleoutermid2_emap.png
+
+newmtl Trunkseg71Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg71_emap.png
+
+newmtl Trunkseg61Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg61_emap.png
+
+newmtl Trunkseg51Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg51_emap.png
+
+newmtl Trunkseg41Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg41_emap.png
+
+newmtl Trunkseg31Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg31_emap.png
+
+newmtl Trunkseg21Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Trunkseg21_emap.png
+
+newmtl Toenailcap02Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap02_emap.png
+
+newmtl Earicicleinnermid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleinnermid1_emap.png
+
+newmtl Earicicleinnertop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleinnertop1_emap.png
+
+newmtl Earicicleoutertip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleoutertip1_emap.png
+
+newmtl Tailshaft1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tailshaft1_emap.png
+
+newmtl Earicicleoutermid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleoutermid1_emap.png
+
+newmtl Earicicleoutertop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleoutertop1_emap.png
+
+newmtl Earinnerrecess1Mtl
+Material Color
+Ka 0.0277553 0.00552174 0.00168692
+Kd 0.0277553 0.00552174 0.00168692
+Ke 1 1 1
+Ks 0.00250342 0.00049804 0.000152153 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earinnerrecess1_emap.png
+
+newmtl Snowhumpsidestep1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowhumpsidestep1_emap.png
+
+newmtl Footicepad2Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footicepad2_emap.png
+
+newmtl Earlowerlobe1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earlowerlobe1_emap.png
+
+newmtl Earouterrim1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earouterrim1_emap.png
+
+newmtl Earupperflap1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earupperflap1_emap.png
+
+newmtl Earicicleinnertip2Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleinnertip2_emap.png
+
+newmtl Earicicleinnermid2Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleinnermid2_emap.png
+
+newmtl Bellyicicleartop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyicicleartop1_emap.png
+
+newmtl Earicicleinnertop2Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleinnertop2_emap.png
+
+newmtl Earicicleoutertip2Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleoutertip2_emap.png
+
+newmtl Earicicleoutertop2Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earicicleoutertop2_emap.png
+
+newmtl Earlowerlobe2Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earlowerlobe2_emap.png
+
+newmtl Earouterrim2Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earouterrim2_emap.png
+
+newmtl Earupperflap2Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Earupperflap2_emap.png
+
+newmtl Othalarune121Mtl
+Material Color
+Ka 0.173439 0.91575 1
+Kd 0.173439 0.91575 1
+Ks 0.0156435 0.0825971 0.0901961 
+
+d 1
+
+Ns 0
+
+newmtl Foreheadrunebacking1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Foreheadrunebacking1_emap.png
+
+newmtl Browfrostlipl1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Browfrostlipl1_emap.png
+
+newmtl Snowhumppeakcap1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowhumppeakcap1_emap.png
+
+newmtl Browfrostupperl1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Browfrostupperl1_emap.png
+
+newmtl Headsnowsidecapl1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowsidecapl1_emap.png
+
+newmtl Legmidwool3Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legmidwool3_emap.png
+
+newmtl Headsnowdripouterl1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowdripouterl1_emap.png
+
+newmtl Eyesocketr1Mtl
+Material Color
+Ka 0.0277553 0.00552174 0.00168692
+Kd 0.0277553 0.00552174 0.00168692
+Ke 1 1 1
+Ks 0.00250342 0.00049804 0.000152153 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Eyesocketr1_emap.png
+
+newmtl Browfrostupperr1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Browfrostupperr1_emap.png
+
+newmtl Headsnowsidecapr1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowsidecapr1_emap.png
+
+newmtl Headsnowdripinnerr1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowdripinnerr1_emap.png
+
+newmtl Headsnowrearmantle1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowrearmantle1_emap.png
+
+newmtl Headsnowcrowntop1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowcrowntop1_emap.png
+
+newmtl Bellyicicleartip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyicicleartip1_emap.png
+
+newmtl Headsnowmid1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowmid1_emap.png
+
+newmtl Headsnowbase1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Headsnowbase1_emap.png
+
+newmtl Skullforeheadupper1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skullforeheadupper1_emap.png
+
+newmtl Skulljawlower1Mtl
+Material Color
+Ka 0.0277553 0.00552174 0.00168692
+Kd 0.0277553 0.00552174 0.00168692
+Ke 1 1 1
+Ks 0.00250342 0.00049804 0.000152153 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skulljawlower1_emap.png
+
+newmtl Skullcheekmass1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skullcheekmass1_emap.png
+
+newmtl Flankicicle4rmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle4rmid1_emap.png
+
+newmtl Skullcore1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skullcore1_emap.png
+
+newmtl Neckbridgemain1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Neckbridgemain1_emap.png
+
+newmtl Legoutershoulderfur1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legoutershoulderfur1_emap.png
+
+newmtl Legupperthigh1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legupperthigh1_emap.png
+
+newmtl Flankshouldersnowl1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankshouldersnowl1_emap.png
+
+newmtl Legmidwool1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legmidwool1_emap.png
+
+newmtl Toenailcap0881Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0881_emap.png
+
+newmtl Flankicicle5lmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle5lmid1_emap.png
+
+newmtl Toenailbase0881Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0881_emap.png
+
+newmtl Toenailcap01Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap01_emap.png
+
+newmtl Bellyicicleblmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyicicleblmid1_emap.png
+
+newmtl Toenailbase01Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase01_emap.png
+
+newmtl Toenailcap0882Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0882_emap.png
+
+newmtl Flankicicle2rmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle2rmid1_emap.png
+
+newmtl Toenailbase0882Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0882_emap.png
+
+newmtl Shinfrostblend1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Shinfrostblend1_emap.png
+
+newmtl Footanklefrost1Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footanklefrost1_emap.png
+
+newmtl Footicepad1Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footicepad1_emap.png
+
+newmtl Bellyiciclebltop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclebltop1_emap.png
+
+newmtl Legoutershoulderfur2Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legoutershoulderfur2_emap.png
+
+newmtl Legupperthigh2Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legupperthigh2_emap.png
+
+newmtl Legmidwool2Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legmidwool2_emap.png
+
+newmtl Toenailcap0883Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0883_emap.png
+
+newmtl Toenailbase02Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase02_emap.png
+
+newmtl Toenailcap0884Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0884_emap.png
+
+newmtl Toenailbase0884Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0884_emap.png
+
+newmtl Bellyiciclearmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclearmid1_emap.png
+
+newmtl Shinfrostblend2Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Shinfrostblend2_emap.png
+
+newmtl Flankicicle5rmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle5rmid1_emap.png
+
+newmtl Skirtlockrearl1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockrearl1_emap.png
+
+newmtl Footanklefrost2Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footanklefrost2_emap.png
+
+newmtl Footsideicebevel2Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footsideicebevel2_emap.png
+
+newmtl Legoutershoulderfur3Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legoutershoulderfur3_emap.png
+
+newmtl Legupperthigh3Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legupperthigh3_emap.png
+
+newmtl Toenailbase0885Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0885_emap.png
+
+newmtl Bellyiciclebrtip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclebrtip1_emap.png
+
+newmtl Toenailcap03Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap03_emap.png
+
+newmtl Toenailbase03Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase03_emap.png
+
+newmtl Toenailcap0886Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0886_emap.png
+
+newmtl Toenailbase0886Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0886_emap.png
+
+newmtl Shinfrostblend3Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Shinfrostblend3_emap.png
+
+newmtl Footanklefrost3Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footanklefrost3_emap.png
+
+newmtl Bellyiciclecentertop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclecentertop1_emap.png
+
+newmtl Footsideicebevel3Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footsideicebevel3_emap.png
+
+newmtl Footicepad3Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footicepad3_emap.png
+
+newmtl Legoutershoulderfur4Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legoutershoulderfur4_emap.png
+
+newmtl Legupperthigh4Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legupperthigh4_emap.png
+
+newmtl Legmidwool4Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Legmidwool4_emap.png
+
+newmtl Torsomidbackslope1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsomidbackslope1_emap.png
+
+newmtl Toenailcap0887Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0887_emap.png
+
+newmtl Toenailbase0887Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0887_emap.png
+
+newmtl Toenailcap04Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap04_emap.png
+
+newmtl Toenailbase04Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase04_emap.png
+
+newmtl Toenailcap0888Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailcap0888_emap.png
+
+newmtl Toenailbase0888Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Toenailbase0888_emap.png
+
+newmtl Footanklefrost4Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footanklefrost4_emap.png
+
+newmtl Footicepad4Mtl
+Material Color
+Ka 0.329729 0.573159 0.812241
+Kd 0.329729 0.573159 0.812241
+Ke 1 1 1
+Ks 0.0297403 0.0516967 0.073261 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Footicepad4_emap.png
+
+newmtl Tailtufttip1Mtl
+Material Color
+Ka 0.0277553 0.00552174 0.00168692
+Kd 0.0277553 0.00552174 0.00168692
+Ke 1 1 1
+Ks 0.00250342 0.00049804 0.000152153 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tailtufttip1_emap.png
+
+newmtl Flankclumprearl1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankclumprearl1_emap.png
+
+newmtl Tailtuftupper1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tailtuftupper1_emap.png
+
+newmtl Tailroot1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Tailroot1_emap.png
+
+newmtl Bellyiciclecentertip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclecentertip1_emap.png
+
+newmtl Bellyiciclecentermid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclecentermid1_emap.png
+
+newmtl Bellyiciclealmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclealmid1_emap.png
+
+newmtl Bellyiciclealtop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclealtop1_emap.png
+
+newmtl Flankicicle4rtip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle4rtip1_emap.png
+
+newmtl Flankicicle5ltip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle5ltip1_emap.png
+
+newmtl Flankicicle5ltop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle5ltop1_emap.png
+
+newmtl Flankicicle4ltip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle4ltip1_emap.png
+
+newmtl Flankicicle4lmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle4lmid1_emap.png
+
+newmtl Flankicicle3ltip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle3ltip1_emap.png
+
+newmtl Skirtlockmidbr1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockmidbr1_emap.png
+
+newmtl Flankicicle3lmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle3lmid1_emap.png
+
+newmtl Flankicicle3ltop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle3ltop1_emap.png
+
+newmtl Flankicicle2ltip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle2ltip1_emap.png
+
+newmtl Flankicicle2lmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle2lmid1_emap.png
+
+newmtl Flankicicle2ltop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle2ltop1_emap.png
+
+newmtl Flankicicle1ltip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle1ltip1_emap.png
+
+newmtl Flankicicle1ltop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle1ltop1_emap.png
+
+newmtl Flanksnowpatchar1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flanksnowpatchar1_emap.png
+
+newmtl Skirtlockmidbl1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockmidbl1_emap.png
+
+newmtl Skirtlockmidal1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockmidal1_emap.png
+
+newmtl Skirtlockfrontl1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockfrontl1_emap.png
+
+newmtl Flankmidsnowpatchl1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankmidsnowpatchl1_emap.png
+
+newmtl Flanksnowpatchbl1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flanksnowpatchbl1_emap.png
+
+newmtl Flanksnowpatchal1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flanksnowpatchal1_emap.png
+
+newmtl Torsorumpbackmid1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsorumpbackmid1_emap.png
+
+newmtl Flankclumpmidl1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankclumpmidl1_emap.png
+
+newmtl Flankclumpfrontl1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankclumpfrontl1_emap.png
+
+newmtl Bellyiciclebrmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclebrmid1_emap.png
+
+newmtl Bellyiciclebrtop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellyiciclebrtop1_emap.png
+
+newmtl Flankicicle5rtop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle5rtop1_emap.png
+
+newmtl Flankicicle3rtip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle3rtip1_emap.png
+
+newmtl Flankicicle3rmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle3rmid1_emap.png
+
+newmtl Flankicicle3rtop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle3rtop1_emap.png
+
+newmtl Flankicicle2rtip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle2rtip1_emap.png
+
+newmtl Flankicicle2rtop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle2rtop1_emap.png
+
+newmtl Flankicicle1rtip1Mtl
+Material Color
+Ka 0.302126 0.84337 1
+Kd 0.302126 0.84337 1
+Ke 1 1 1
+Ks 0.0272505 0.0760686 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle1rtip1_emap.png
+
+newmtl Flankicicle1rmid1Mtl
+Material Color
+Ka 0.157281 0.560499 0.859174
+Kd 0.157281 0.560499 0.859174
+Ke 1 1 1
+Ks 0.0141861 0.0505548 0.0774941 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle1rmid1_emap.png
+
+newmtl Flankicicle1rtop1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankicicle1rtop1_emap.png
+
+newmtl Skirtlockhipr1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockhipr1_emap.png
+
+newmtl Skirtlockrearr1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockrearr1_emap.png
+
+newmtl Skirtlockmidar1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Skirtlockmidar1_emap.png
+
+newmtl Flankshouldersnowr1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankshouldersnowr1_emap.png
+
+newmtl Flankmidsnowpatchr1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankmidsnowpatchr1_emap.png
+
+newmtl Flanksnowpatchbr1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flanksnowpatchbr1_emap.png
+
+newmtl Flankclumprearr1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankclumprearr1_emap.png
+
+newmtl Flankclumpmidr1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankclumpmidr1_emap.png
+
+newmtl Flankclumpfrontr1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankclumpfrontr1_emap.png
+
+newmtl Chestsnowtopstep1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Chestsnowtopstep1_emap.png
+
+newmtl Flankupperr1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Flankupperr1_emap.png
+
+newmtl Bellysnowdeep1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Bellysnowdeep1_emap.png
+
+newmtl Chestsnowlower1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Chestsnowlower1_emap.png
+
+newmtl Chestsnowcore1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Chestsnowcore1_emap.png
+
+newmtl Snowbackreartier31Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowbackreartier31_emap.png
+
+newmtl Snowbackreartier21Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowbackreartier21_emap.png
+
+newmtl Snowbackreartier11Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowbackreartier11_emap.png
+
+newmtl Snowbackmidrim1Mtl
+Material Color
+Ka 0.523443 0.722672 0.891262
+Kd 0.523443 0.722672 0.891262
+Ke 1 1 1
+Ks 0.0472125 0.0651822 0.0803883 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowbackmidrim1_emap.png
+
+newmtl Snowhumpfront1Mtl
+Material Color
+Ka 0.859174 0.923993 0.991393
+Kd 0.859174 0.923993 0.991393
+Ke 1 1 1
+Ks 0.0774941 0.0833406 0.0894198 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Snowhumpfront1_emap.png
+
+newmtl Torsorumpbottomround1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsorumpbottomround1_emap.png
+
+newmtl Torsorumpbackcap1Mtl
+Material Color
+Ka 0.0619075 0.0134734 0.00369724
+Kd 0.0619075 0.0134734 0.00369724
+Ke 1 1 1
+Ks 0.00558381 0.00121525 0.000333476 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsorumpbackcap1_emap.png
+
+newmtl Torsorumpupper1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsorumpupper1_emap.png
+
+newmtl Torsohighhumppeak1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsohighhumppeak1_emap.png
+
+newmtl Torsohighhumpbase1Mtl
+Material Color
+Ka 0.234895 0.0657539 0.018913
+Kd 0.234895 0.0657539 0.018913
+Ke 1 1 1
+Ks 0.0211866 0.00593074 0.00170588 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsohighhumpbase1_emap.png
+
+newmtl Torsocoremass1Mtl
+Material Color
+Ka 0.144972 0.0356144 0.00902149
+Kd 0.144972 0.0356144 0.00902149
+Ke 1 1 1
+Ks 0.0130759 0.00321228 0.000813703 
+
+d 1
+
+Ns 0
+
+map_Ka Tusktipterminal1_diff.png
+map_Kd Tusktipterminal1_diff.png
+map_d Tusktipterminal1_diff.png
+
+map_Bump Tusktipterminal1_nmap.png
+
+map_Ns Tusktipterminal1_spec.png
+
+map_Ke Torsocoremass1_emap.png
+

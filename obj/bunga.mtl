@@ -1,0 +1,7245 @@
+newmtl Corespiketip81Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip81_emap.png
+
+newmtl Petalb51Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalb51_emap.png
+
+newmtl Spot5321Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5321_emap.png
+
+newmtl Spot5371Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5371_emap.png
+
+newmtl Riminner121Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner121_emap.png
+
+newmtl Rimblock131Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock131_emap.png
+
+newmtl Spot1141Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1141_emap.png
+
+newmtl Spot5211Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5211_emap.png
+
+newmtl Spot4131Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4131_emap.png
+
+newmtl Spot5361Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5361_emap.png
+
+newmtl Rimspot1031Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1031_emap.png
+
+newmtl Corespike71Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike71_emap.png
+
+newmtl Spot5301Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5301_emap.png
+
+newmtl Rimspot211Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot211_emap.png
+
+newmtl Spot4171Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4171_emap.png
+
+newmtl Spot5311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5311_emap.png
+
+newmtl Spot5351Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5351_emap.png
+
+newmtl Spot5331Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5331_emap.png
+
+newmtl Spot5341Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5341_emap.png
+
+newmtl Spot591Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot591_emap.png
+
+newmtl Riminner151Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner151_emap.png
+
+newmtl Spot5291Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5291_emap.png
+
+newmtl Spot5281Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5281_emap.png
+
+newmtl Spot5271Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5271_emap.png
+
+newmtl Spot5261Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5261_emap.png
+
+newmtl Rimspot1511Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1511_emap.png
+
+newmtl Petala51Mtl
+Material Color
+Ka 0.302126 0.0103978 0.00552174
+Kd 0.302126 0.0103978 0.00552174
+Ke 1 1 1
+Ks 0.0272505 0.000937841 0.00049804 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petala51_emap.png
+
+newmtl Spot161Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot161_emap.png
+
+newmtl Spot1111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1111_emap.png
+
+newmtl Spot5251Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5251_emap.png
+
+newmtl Petala11Mtl
+Material Color
+Ka 0.302126 0.0103978 0.00552174
+Kd 0.302126 0.0103978 0.00552174
+Ke 1 1 1
+Ks 0.0272505 0.000937841 0.00049804 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petala11_emap.png
+
+newmtl Spot4231Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4231_emap.png
+
+newmtl Petalc21Mtl
+Material Color
+Ka 0.612066 0.0445526 0.0231036
+Kd 0.612066 0.0445526 0.0231036
+Ke 1 1 1
+Ks 0.0552059 0.00401847 0.00208385 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalc21_emap.png
+
+newmtl Spot5241Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5241_emap.png
+
+newmtl Petallobel51Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallobel51_emap.png
+
+newmtl Corespiketip131Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip131_emap.png
+
+newmtl Spot1101Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1101_emap.png
+
+newmtl Spot5231Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5231_emap.png
+
+newmtl Spot4201Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4201_emap.png
+
+newmtl Corespiketip31Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip31_emap.png
+
+newmtl Corespike61Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike61_emap.png
+
+newmtl Spot5221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5221_emap.png
+
+newmtl Spot5201Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5201_emap.png
+
+newmtl Rimspot1311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1311_emap.png
+
+newmtl Spot5151Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5151_emap.png
+
+newmtl Spot5171Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5171_emap.png
+
+newmtl Rimspot821Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot821_emap.png
+
+newmtl Spot3121Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3121_emap.png
+
+newmtl Spot5191Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5191_emap.png
+
+newmtl Riminner141Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner141_emap.png
+
+newmtl Spot5181Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5181_emap.png
+
+newmtl Spot5161Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5161_emap.png
+
+newmtl Spot4241Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4241_emap.png
+
+newmtl Spot4321Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4321_emap.png
+
+newmtl Petalc51Mtl
+Material Color
+Ka 0.612066 0.0445526 0.0231036
+Kd 0.612066 0.0445526 0.0231036
+Ke 1 1 1
+Ks 0.0552059 0.00401847 0.00208385 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalc51_emap.png
+
+newmtl Spot5141Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5141_emap.png
+
+newmtl Spot1211Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1211_emap.png
+
+newmtl Spot5131Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5131_emap.png
+
+newmtl Spot4181Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4181_emap.png
+
+newmtl Spot551Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot551_emap.png
+
+newmtl Rimspot1521Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1521_emap.png
+
+newmtl Petallobel21Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallobel21_emap.png
+
+newmtl Spot4351Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4351_emap.png
+
+newmtl Spot5121Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5121_emap.png
+
+newmtl Spot1221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1221_emap.png
+
+newmtl Spot4211Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4211_emap.png
+
+newmtl Spot5111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5111_emap.png
+
+newmtl Spot4271Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4271_emap.png
+
+newmtl Spot4261Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4261_emap.png
+
+newmtl Rimspot921Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot921_emap.png
+
+newmtl Spot5101Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot5101_emap.png
+
+newmtl Spot4331Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4331_emap.png
+
+newmtl Spot3151Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3151_emap.png
+
+newmtl Spot581Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot581_emap.png
+
+newmtl Spot571Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot571_emap.png
+
+newmtl Spot561Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot561_emap.png
+
+newmtl Riminner111Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner111_emap.png
+
+newmtl Spot3231Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3231_emap.png
+
+newmtl Spot4361Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4361_emap.png
+
+newmtl Spot541Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot541_emap.png
+
+newmtl Spot4281Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4281_emap.png
+
+newmtl Spot531Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot531_emap.png
+
+newmtl Spot4341Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4341_emap.png
+
+newmtl Rimspot221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot221_emap.png
+
+newmtl Spot511Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot511_emap.png
+
+newmtl Petallober41Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallober41_emap.png
+
+newmtl Spot521Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot521_emap.png
+
+newmtl Spot4311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4311_emap.png
+
+newmtl Petallober51Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallober51_emap.png
+
+newmtl Spot1231Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1231_emap.png
+
+newmtl Petaltip51Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petaltip51_emap.png
+
+newmtl Rimblock111Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock111_emap.png
+
+newmtl Spot4371Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4371_emap.png
+
+newmtl Spot4301Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4301_emap.png
+
+newmtl Spot4191Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4191_emap.png
+
+newmtl Spot441Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot441_emap.png
+
+newmtl Spot4291Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4291_emap.png
+
+newmtl Rimblock121Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock121_emap.png
+
+newmtl Spot321Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot321_emap.png
+
+newmtl Spot4251Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4251_emap.png
+
+newmtl Spot4221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4221_emap.png
+
+newmtl Spot1341Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1341_emap.png
+
+newmtl Spot4161Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4161_emap.png
+
+newmtl Petallober21Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallober21_emap.png
+
+newmtl Spot2371Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2371_emap.png
+
+newmtl Spot4151Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4151_emap.png
+
+newmtl Spot4141Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4141_emap.png
+
+newmtl Spot3101Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3101_emap.png
+
+newmtl Spot4121Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4121_emap.png
+
+newmtl Riminner21Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner21_emap.png
+
+newmtl Spot4111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4111_emap.png
+
+newmtl Corespiketip181Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip181_emap.png
+
+newmtl Spot1291Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1291_emap.png
+
+newmtl Spot4101Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot4101_emap.png
+
+newmtl Spot1271Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1271_emap.png
+
+newmtl Spot491Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot491_emap.png
+
+newmtl Spot481Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot481_emap.png
+
+newmtl Spot471Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot471_emap.png
+
+newmtl Corespiketip21Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip21_emap.png
+
+newmtl Spot461Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot461_emap.png
+
+newmtl Rimspot111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot111_emap.png
+
+newmtl Spot3161Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3161_emap.png
+
+newmtl Spot451Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot451_emap.png
+
+newmtl Spot3131Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3131_emap.png
+
+newmtl Petaltip41Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petaltip41_emap.png
+
+newmtl Spot431Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot431_emap.png
+
+newmtl Spot421Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot421_emap.png
+
+newmtl Spot411Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot411_emap.png
+
+newmtl Petallobel41Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallobel41_emap.png
+
+newmtl Petalc41Mtl
+Material Color
+Ka 0.612066 0.0445526 0.0231036
+Kd 0.612066 0.0445526 0.0231036
+Ke 1 1 1
+Ks 0.0552059 0.00401847 0.00208385 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalc41_emap.png
+
+newmtl Petalb41Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalb41_emap.png
+
+newmtl Corespike101Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike101_emap.png
+
+newmtl Corespike131Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike131_emap.png
+
+newmtl Petala41Mtl
+Material Color
+Ka 0.302126 0.0103978 0.00552174
+Kd 0.302126 0.0103978 0.00552174
+Ke 1 1 1
+Ks 0.0272505 0.000937841 0.00049804 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petala41_emap.png
+
+newmtl Spot2131Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2131_emap.png
+
+newmtl Spot3371Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3371_emap.png
+
+newmtl Spot3311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3311_emap.png
+
+newmtl Spot3361Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3361_emap.png
+
+newmtl Spot3351Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3351_emap.png
+
+newmtl Spot1261Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1261_emap.png
+
+newmtl Spot3341Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3341_emap.png
+
+newmtl Corespiketip121Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip121_emap.png
+
+newmtl Spot3331Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3331_emap.png
+
+newmtl Spot3321Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3321_emap.png
+
+newmtl Rimspot1421Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1421_emap.png
+
+newmtl Spot3301Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3301_emap.png
+
+newmtl Groundleaf61Mtl
+Material Color
+Ka 0.0915184 0.302126 0.0253713
+Kd 0.0915184 0.302126 0.0253713
+Ke 1 1 1
+Ks 0.0082546 0.0272505 0.00228839 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf61_emap.png
+
+newmtl Spot3291Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3291_emap.png
+
+newmtl Corespike31Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike31_emap.png
+
+newmtl Spot3281Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3281_emap.png
+
+newmtl Spot3271Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3271_emap.png
+
+newmtl Spot3261Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3261_emap.png
+
+newmtl Spot3251Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3251_emap.png
+
+newmtl Spot3241Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3241_emap.png
+
+newmtl Rimblock71Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock71_emap.png
+
+newmtl Spot3221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3221_emap.png
+
+newmtl Corespike161Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike161_emap.png
+
+newmtl Spot3211Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3211_emap.png
+
+newmtl Spot3201Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3201_emap.png
+
+newmtl Spot3191Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3191_emap.png
+
+newmtl Spot3181Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3181_emap.png
+
+newmtl Spot3171Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3171_emap.png
+
+newmtl Spot3141Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3141_emap.png
+
+newmtl Rimspot1211Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1211_emap.png
+
+newmtl Spot191Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot191_emap.png
+
+newmtl Spot3111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot3111_emap.png
+
+newmtl Rimspot1431Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1431_emap.png
+
+newmtl Spot391Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot391_emap.png
+
+newmtl Spot381Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot381_emap.png
+
+newmtl Spot361Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot361_emap.png
+
+newmtl Spot371Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot371_emap.png
+
+newmtl Spot351Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot351_emap.png
+
+newmtl Spot341Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot341_emap.png
+
+newmtl Spot331Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot331_emap.png
+
+newmtl Spot311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot311_emap.png
+
+newmtl Petallober31Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallober31_emap.png
+
+newmtl Corespike111Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike111_emap.png
+
+newmtl Petallobel31Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallobel31_emap.png
+
+newmtl Spot291Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot291_emap.png
+
+newmtl Petaltip31Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petaltip31_emap.png
+
+newmtl Corespike171Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike171_emap.png
+
+newmtl Petalc31Mtl
+Material Color
+Ka 0.612066 0.0445526 0.0231036
+Kd 0.612066 0.0445526 0.0231036
+Ke 1 1 1
+Ks 0.0552059 0.00401847 0.00208385 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalc31_emap.png
+
+newmtl Riminner71Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner71_emap.png
+
+newmtl Corespiketip41Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip41_emap.png
+
+newmtl Petaltip11Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petaltip11_emap.png
+
+newmtl Petalb31Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalb31_emap.png
+
+newmtl Petala31Mtl
+Material Color
+Ka 0.302126 0.0103978 0.00552174
+Kd 0.302126 0.0103978 0.00552174
+Ke 1 1 1
+Ks 0.0272505 0.000937841 0.00049804 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petala31_emap.png
+
+newmtl Spot2361Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2361_emap.png
+
+newmtl Rimblock81Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock81_emap.png
+
+newmtl Petallobel11Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallobel11_emap.png
+
+newmtl Spot2351Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2351_emap.png
+
+newmtl Corespiketip161Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip161_emap.png
+
+newmtl Spot2341Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2341_emap.png
+
+newmtl Centerdisc1Mtl
+Material Color
+Ka 0.0384727 0.00226295 0.00293232
+Kd 0.0384727 0.00226295 0.00293232
+Ke 1 1 1
+Ks 0.00347009 0.00020411 0.000264484 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Centerdisc1_emap.png
+
+newmtl Spot2331Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2331_emap.png
+
+newmtl Spot2291Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2291_emap.png
+
+newmtl Spot2321Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2321_emap.png
+
+newmtl Spot2311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2311_emap.png
+
+newmtl Spot2301Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2301_emap.png
+
+newmtl Spot2281Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2281_emap.png
+
+newmtl Rimblock151Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock151_emap.png
+
+newmtl Spot2271Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2271_emap.png
+
+newmtl Spot171Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot171_emap.png
+
+newmtl Spot2261Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2261_emap.png
+
+newmtl Spot2251Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2251_emap.png
+
+newmtl Spot2241Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2241_emap.png
+
+newmtl Spot261Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot261_emap.png
+
+newmtl Spot2231Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2231_emap.png
+
+newmtl Rimblock61Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock61_emap.png
+
+newmtl Spot2221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2221_emap.png
+
+newmtl Spot2211Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2211_emap.png
+
+newmtl Spot2201Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2201_emap.png
+
+newmtl Spot2191Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2191_emap.png
+
+newmtl Spot2181Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2181_emap.png
+
+newmtl Spot2171Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2171_emap.png
+
+newmtl Spot2161Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2161_emap.png
+
+newmtl Spot2151Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2151_emap.png
+
+newmtl Rimblock41Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock41_emap.png
+
+newmtl Spot2141Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2141_emap.png
+
+newmtl Spot181Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot181_emap.png
+
+newmtl Spot2121Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2121_emap.png
+
+newmtl Spot2111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2111_emap.png
+
+newmtl Spot2101Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot2101_emap.png
+
+newmtl Spot281Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot281_emap.png
+
+newmtl Spot271Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot271_emap.png
+
+newmtl Groundleaf11Mtl
+Material Color
+Ka 0.0619075 0.21952 0.0209511
+Kd 0.0619075 0.21952 0.0209511
+Ke 1 1 1
+Ks 0.00558381 0.0197998 0.00188971 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf11_emap.png
+
+newmtl Spot251Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot251_emap.png
+
+newmtl Spot241Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot241_emap.png
+
+newmtl Spot231Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot231_emap.png
+
+newmtl Corespike141Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike141_emap.png
+
+newmtl Spot221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot221_emap.png
+
+newmtl Spot211Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot211_emap.png
+
+newmtl Petaltip21Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petaltip21_emap.png
+
+newmtl Petalb21Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalb21_emap.png
+
+newmtl Rimspot1321Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1321_emap.png
+
+newmtl Petala21Mtl
+Material Color
+Ka 0.302126 0.0103978 0.00552174
+Kd 0.302126 0.0103978 0.00552174
+Ke 1 1 1
+Ks 0.0272505 0.000937841 0.00049804 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petala21_emap.png
+
+newmtl Rimspot411Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot411_emap.png
+
+newmtl Corespike91Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike91_emap.png
+
+newmtl Spot1371Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1371_emap.png
+
+newmtl Spot1361Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1361_emap.png
+
+newmtl Rimspot621Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot621_emap.png
+
+newmtl Spot1351Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1351_emap.png
+
+newmtl Spot1331Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1331_emap.png
+
+newmtl Spot1321Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1321_emap.png
+
+newmtl Spot1311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1311_emap.png
+
+newmtl Spot1301Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1301_emap.png
+
+newmtl Spot1281Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1281_emap.png
+
+newmtl Spot1251Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1251_emap.png
+
+newmtl Spot1241Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1241_emap.png
+
+newmtl Spot1201Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1201_emap.png
+
+newmtl Spot1191Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1191_emap.png
+
+newmtl Spot1181Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1181_emap.png
+
+newmtl Spot1171Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1171_emap.png
+
+newmtl Spot1161Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1161_emap.png
+
+newmtl Spot1151Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1151_emap.png
+
+newmtl Spot1131Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1131_emap.png
+
+newmtl Spot1121Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot1121_emap.png
+
+newmtl Spot151Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot151_emap.png
+
+newmtl Spot141Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot141_emap.png
+
+newmtl Spot131Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot131_emap.png
+
+newmtl Riminner61Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner61_emap.png
+
+newmtl Spot121Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot121_emap.png
+
+newmtl Rimspot121Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot121_emap.png
+
+newmtl Spot111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Spot111_emap.png
+
+newmtl Petallober11Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petallober11_emap.png
+
+newmtl Petalc11Mtl
+Material Color
+Ka 0.612066 0.0445526 0.0231036
+Kd 0.612066 0.0445526 0.0231036
+Ke 1 1 1
+Ks 0.0552059 0.00401847 0.00208385 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalc11_emap.png
+
+newmtl Petalb11Mtl
+Material Color
+Ka 0.487765 0.0231036 0.0118813
+Kd 0.487765 0.0231036 0.0118813
+Ke 1 1 1
+Ks 0.0439945 0.00208385 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Petalb11_emap.png
+
+newmtl Corespike181Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike181_emap.png
+
+newmtl Corespiketip171Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip171_emap.png
+
+newmtl Corespiketip151Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip151_emap.png
+
+newmtl Corespike151Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike151_emap.png
+
+newmtl Corespiketip141Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip141_emap.png
+
+newmtl Rimspot031Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot031_emap.png
+
+newmtl Corespike121Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike121_emap.png
+
+newmtl Corespiketip61Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip61_emap.png
+
+newmtl Corespiketip111Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip111_emap.png
+
+newmtl Corespiketip101Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip101_emap.png
+
+newmtl Corespiketip91Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip91_emap.png
+
+newmtl Corespike81Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike81_emap.png
+
+newmtl Rimblock51Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock51_emap.png
+
+newmtl Corespiketip71Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip71_emap.png
+
+newmtl Corespiketip51Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip51_emap.png
+
+newmtl Groundleaf71Mtl
+Material Color
+Ka 0.0619075 0.21952 0.0209511
+Kd 0.0619075 0.21952 0.0209511
+Ke 1 1 1
+Ks 0.00558381 0.0197998 0.00188971 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf71_emap.png
+
+newmtl Corespike51Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike51_emap.png
+
+newmtl Corespike41Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike41_emap.png
+
+newmtl Corespike21Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike21_emap.png
+
+newmtl Corespiketip11Mtl
+Material Color
+Ka 0.812241 0.183549 0.0356144
+Kd 0.812241 0.183549 0.0356144
+Ke 1 1 1
+Ks 0.073261 0.0165554 0.00321228 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespiketip11_emap.png
+
+newmtl Corespike11Mtl
+Material Color
+Ka 0.320382 0.0151752 0.00775103
+Kd 0.320382 0.0151752 0.00775103
+Ke 1 1 1
+Ks 0.0288972 0.00136875 0.000699112 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Corespike11_emap.png
+
+newmtl Rimspot1531Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1531_emap.png
+
+newmtl Rimspot1411Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1411_emap.png
+
+newmtl Rimblock141Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock141_emap.png
+
+newmtl Rimspot1331Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1331_emap.png
+
+newmtl Riminner131Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner131_emap.png
+
+newmtl Rimspot1231Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1231_emap.png
+
+newmtl Rimspot1221Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1221_emap.png
+
+newmtl Rimspot1131Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1131_emap.png
+
+newmtl Rimspot1121Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1121_emap.png
+
+newmtl Rimspot1111Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1111_emap.png
+
+newmtl Rimspot1021Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1021_emap.png
+
+newmtl Rimspot1011Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot1011_emap.png
+
+newmtl Riminner101Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner101_emap.png
+
+newmtl Rimblock101Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock101_emap.png
+
+newmtl Rimspot931Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot931_emap.png
+
+newmtl Rimspot911Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot911_emap.png
+
+newmtl Riminner91Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner91_emap.png
+
+newmtl Rimblock91Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock91_emap.png
+
+newmtl Rimspot831Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot831_emap.png
+
+newmtl Rimspot811Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot811_emap.png
+
+newmtl Riminner81Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner81_emap.png
+
+newmtl Rimspot731Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot731_emap.png
+
+newmtl Rimspot721Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot721_emap.png
+
+newmtl Rimspot711Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot711_emap.png
+
+newmtl Rimspot631Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot631_emap.png
+
+newmtl Rimspot611Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot611_emap.png
+
+newmtl Rimspot531Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot531_emap.png
+
+newmtl Rimspot521Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot521_emap.png
+
+newmtl Rimspot511Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot511_emap.png
+
+newmtl Riminner51Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner51_emap.png
+
+newmtl Rimspot431Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot431_emap.png
+
+newmtl Rimspot421Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot421_emap.png
+
+newmtl Riminner41Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner41_emap.png
+
+newmtl Rimspot331Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot331_emap.png
+
+newmtl Rimspot321Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot321_emap.png
+
+newmtl Rimspot311Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot311_emap.png
+
+newmtl Riminner31Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner31_emap.png
+
+newmtl Moundsoil1Mtl
+Material Color
+Ka 0.0697271 0.0328759 0.0151752
+Kd 0.0697271 0.0328759 0.0151752
+Ke 1 1 1
+Ks 0.00628911 0.00296528 0.00136875 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Moundsoil1_emap.png
+
+newmtl Rimblock31Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock31_emap.png
+
+newmtl Rimspot231Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot231_emap.png
+
+newmtl Rimblock21Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock21_emap.png
+
+newmtl Rimspot131Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot131_emap.png
+
+newmtl Riminner11Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner11_emap.png
+
+newmtl Rimblock11Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock11_emap.png
+
+newmtl Rimspot021Mtl
+Material Color
+Ka 0.907547 0.781751 0.598942
+Kd 0.907547 0.781751 0.598942
+Ke 1 1 1
+Ks 0.0818572 0.0705108 0.0540222 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot021_emap.png
+
+newmtl Rimspot011Mtl
+Material Color
+Ka 0.827726 0.638779 0.43134
+Kd 0.827726 0.638779 0.43134
+Ke 1 1 1
+Ks 0.0746576 0.0576154 0.0389052 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimspot011_emap.png
+
+newmtl Riminner01Mtl
+Material Color
+Ka 0.234895 0.018913 0.0118813
+Kd 0.234895 0.018913 0.0118813
+Ke 1 1 1
+Ks 0.0211866 0.00170588 0.00107165 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Riminner01_emap.png
+
+newmtl Rimblock01Mtl
+Material Color
+Ka 0.638779 0.111299 0.0619075
+Kd 0.638779 0.111299 0.0619075
+Ke 1 1 1
+Ks 0.0576154 0.0100388 0.00558381 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Rimblock01_emap.png
+
+newmtl Cupfloor1Mtl
+Material Color
+Ka 0.0384727 0.00226295 0.00293232
+Kd 0.0384727 0.00226295 0.00293232
+Ke 1 1 1
+Ks 0.00347009 0.00020411 0.000264484 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Cupfloor1_emap.png
+
+newmtl Groundleaf91Mtl
+Material Color
+Ka 0.0619075 0.21952 0.0209511
+Kd 0.0619075 0.21952 0.0209511
+Ke 1 1 1
+Ks 0.00558381 0.0197998 0.00188971 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf91_emap.png
+
+newmtl Groundleaf81Mtl
+Material Color
+Ka 0.0915184 0.302126 0.0253713
+Kd 0.0915184 0.302126 0.0253713
+Ke 1 1 1
+Ks 0.0082546 0.0272505 0.00228839 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf81_emap.png
+
+newmtl Groundleaf51Mtl
+Material Color
+Ka 0.0619075 0.21952 0.0209511
+Kd 0.0619075 0.21952 0.0209511
+Ke 1 1 1
+Ks 0.00558381 0.0197998 0.00188971 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf51_emap.png
+
+newmtl Groundleaf41Mtl
+Material Color
+Ka 0.0915184 0.302126 0.0253713
+Kd 0.0915184 0.302126 0.0253713
+Ke 1 1 1
+Ks 0.0082546 0.0272505 0.00228839 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf41_emap.png
+
+newmtl Groundleaf31Mtl
+Material Color
+Ka 0.0619075 0.21952 0.0209511
+Kd 0.0619075 0.21952 0.0209511
+Ke 1 1 1
+Ks 0.00558381 0.0197998 0.00188971 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf31_emap.png
+
+newmtl Groundleaf21Mtl
+Material Color
+Ka 0.0915184 0.302126 0.0253713
+Kd 0.0915184 0.302126 0.0253713
+Ke 1 1 1
+Ks 0.0082546 0.0272505 0.00228839 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf21_emap.png
+
+newmtl Groundleaf01Mtl
+Material Color
+Ka 0.0915184 0.302126 0.0253713
+Kd 0.0915184 0.302126 0.0253713
+Ke 1 1 1
+Ks 0.0082546 0.0272505 0.00228839 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Groundleaf01_emap.png
+
+newmtl Moundmoss1Mtl
+Material Color
+Ka 0.0253713 0.116576 0.0134734
+Kd 0.0253713 0.116576 0.0134734
+Ke 1 1 1
+Ks 0.00228839 0.0105147 0.00121525 
+
+d 1
+
+Ns 0
+
+map_Ka Spot5371_diff.png
+map_Kd Spot5371_diff.png
+map_d Spot5371_diff.png
+
+map_Bump Spot5371_nmap.png
+
+map_Ns Spot5371_spec.png
+
+map_Ke Moundmoss1_emap.png
+

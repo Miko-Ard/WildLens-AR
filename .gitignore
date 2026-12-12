@@ -1,0 +1,6 @@
+node_modules/
+web-ar/node_modules/
+web-ar/dist/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Arsip Lapangan Flora &amp; Fauna AR</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="ar-container"></div>
+    <div id="hotspot-layer" class="hotspot-layer" aria-live="polite"></div>
+
+    <div class="hud">
+      <header class="hud-top">
+        <div class="status-pill">
+          <span class="status-dot" id="status-dot" aria-hidden="true"></span>
+          <span id="status-text">Menyiapkan lensa...</span>
+        </div>
+
+        <button
+          id="toggle-catalog-btn"
+          class="icon-btn"
+          type="button"
+          aria-label="Daftar spesimen kartu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="scan-reticle" id="scan-frame" aria-hidden="true">
+        <span class="reticle-corner tl"></span>
+        <span class="reticle-corner tr"></span>
+        <span class="reticle-corner bl"></span>
+        <span class="reticle-corner br"></span>
+      </div>
+
+      <footer class="hud-bottom">
+        <div class="specimen-bar hidden" id="card-badge">
+          <div class="specimen-meta">
+            <span class="kingdom-tag" id="card-kingdom">Fauna</span>
+            <strong id="card-name">-</strong>
+          </div>
+          <div class="specimen-actions">
+            <button id="toggle-3d-btn" class="action-chip" type="button">Buka Kartu 3D</button>
+            <button id="read-sheet-btn" class="action-chip secondary" type="button">Baca Penuh</button>
+          </div>
+        </div>
+        <p class="hint-pill" id="hint-text">Arahkan kamera ke kartu spesimen</p>
+      </footer>
+    </div>
+
+    <div class="overlay" id="start-overlay">
+      <div class="sheet-card intro-sheet">
+        <div class="sheet-rule" aria-hidden="true"></div>
+        <h1>Arsip Flora &amp; Fauna</h1>
+        <p>
+          Pindai kartu untuk memunculkan model 3D, lalu ketuk titik penanda atau hewannya untuk membuka catatan ilmiah dunia nyata.
+        </p>
+        <button id="start-btn" class="primary-btn" type="button">Aktifkan Kamera</button>
+        <p class="overlay-error" id="error-note" role="alert"></p>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="detail-overlay" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="sheet-card specimen-sheet">
+        <div class="sheet-rule" id="detail-rule" aria-hidden="true"></div>
+        <div class="sheet-header">
+          <span class="kingdom-tag" id="detail-kingdom">Fauna</span>
+          <button id="close-detail-btn" class="close-btn" type="button" aria-label="Tutup catatan">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+        <h2 id="detail-title">-</h2>
+        <p class="scientific-name" id="detail-scientific">-</p>
+
+        <dl class="facts-grid">
+          <div class="fact-item">
+            <dt>Era / Tahun</dt>
+            <dd id="detail-era">-</dd>
+          </div>
+          <div class="fact-item">
+            <dt>Pola Makan</dt>
+            <dd id="detail-diet">-</dd>
+          </div>
+          <div class="fact-item">
+            <dt>Habitat</dt>
+            <dd id="detail-habitat">-</dd>
+          </div>
+        </dl>
+
+        <p class="detail-desc" id="detail-description">-</p>
+      </div>
+    </div>
+
+    <div class="overlay hidden" id="info-overlay" role="dialog" aria-modal="true" aria-labelledby="catalog-title">
+      <div class="sheet-card specimen-sheet">
+        <div class="sheet-rule" aria-hidden="true"></div>
+        <div class="sheet-header">
+          <span class="kingdom-tag">Katalog Kartu</span>
+          <button id="close-info-btn" class="close-btn" type="button" aria-label="Tutup daftar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+        <h2 id="catalog-title">Enam Spesimen Tersedia</h2>
+        <ul id="card-list" class="catalog-list"></ul>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
