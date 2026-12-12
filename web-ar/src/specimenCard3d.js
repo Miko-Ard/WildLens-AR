@@ -136,7 +136,7 @@ function renderCardTexture(card, maxAnisotropy) {
 
   const texture = new THREE.CanvasTexture(canvas);
   texture.colorSpace = THREE.SRGBColorSpace;
-  texture.anisotropy = Math.min(8, maxAnisotropy || 4);
+  texture.anisotropy = Math.min(4, maxAnisotropy || 2);
   texture.needsUpdate = true;
   return texture;
 }

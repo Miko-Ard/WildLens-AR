@@ -235,12 +235,14 @@ async function startAR() {
     const mindarThree = new MindARThree({
       container,
       imageTargetSrc: './targets/cards.mind',
-      maxTrack: 2,
+      maxTrack: 1,
       uiLoading: 'no',
       uiScanning: 'no',
     });
 
     const { renderer, scene, camera } = mindarThree;
+    // Cap pixel ratio at 1.5 so high-DPR phones (3x) don't drop frames
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.35;
@@ -251,23 +253,15 @@ async function startAR() {
       'Tampilan kamera AR interaktif Flora dan Fauna. Ketuk model atau titik info untuk membaca deskripsi 3D.',
     );
 
-    const ambientLight = new THREE.AmbientLight(0xffffff, 1.1);
+    const ambientLight = new THREE.AmbientLight(0xffffff, 1.25);
     scene.add(ambientLight);
 
     const hemiLight = new THREE.HemisphereLight(0xffffff, 0x94a3b8, 1.6);
     scene.add(hemiLight);
 
-    const pointLight = new THREE.PointLight(0xfff7ed, 2.8, 0, 0);
-    pointLight.position.set(0, 1.2, 2.5);
-    scene.add(pointLight);
-
-    const keyLight = new THREE.DirectionalLight(0xffffff, 2.2);
-    keyLight.position.set(2, 4, 3);
+    const keyLight = new THREE.DirectionalLight(0xffffff, 2.4);
+    keyLight.position.set(1.5, 3, 3);
     scene.add(keyLight);
-
-    const fillLight = new THREE.DirectionalLight(0xe0f2fe, 1.2);
-    fillLight.position.set(-2, -1, 2);
-    scene.add(fillLight);
 
     await Promise.all(
       CARDS_CONFIG.map(async (card) => {
